@@ -20,22 +20,26 @@ The library eliminates the need for manually writing repetitive preprocessing lo
 
 ---
 
-## 🛠 Installation
+## 🛠️ Installation
 
-You can install AutoPX directly from source (or via pip in the future):
+AutoPX is available on the Python Package Index (PyPI).
+
+### Install using pip
 
 ```bash
-pip install AutoPX==1.0.1
+pip install AutoPX
 ```
 
-Or for development:
+### Install from source
+
 ```bash
 git clone https://github.com/MudassarGill/AutoPX.git
 cd AutoPX
 pip install -e .
 ```
 
----
+For package information and available releases, visit
+[AutoPX on PyPI](https://pypi.org/project/AutoPX/).
 
 ## 📖 Usage Example
 
